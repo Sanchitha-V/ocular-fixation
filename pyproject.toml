@@ -1,0 +1,16 @@
+[project]
+name = "ocular-fixation"
+version = "0.2.0"
+description = "OpenCV pupil-centroid estimation, EMA smoothing, quadrant mapping, and dwell fixation tracker."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Sanchitha V" }]
+
+[project.urls]
+Repository = "https://github.com/Sanchitha-V/ocular-fixation"
+Issues = "https://github.com/Sanchitha-V/ocular-fixation/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
